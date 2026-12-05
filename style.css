@@ -292,3 +292,117 @@ html {
 #wishlist {
     scroll-margin-top: 20px;
 }
+
+/* DAY 5 - CHRISTMAS TREE */
+
+.tree-page {
+    background-color: #fffaf0;
+    padding: 60px 20px;
+    text-align: center;
+    min-height: 750px;
+}
+
+.tree-page h1 {
+    color: #165b38;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.tree-intro {
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.christmas-tree {
+    position: relative;
+    width: 350px;
+    height: 450px;
+    margin: 0 auto 35px;
+}
+
+.tree-star {
+    color: #ffbf00;
+    font-size: 65px;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 5;
+    text-shadow: 0 0 12px #ffbf00;
+}
+
+.tree-layer {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(135deg, #23834b, #10432f);
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+.layer-one {
+    top: 65px;
+    width: 170px;
+    height: 145px;
+}
+
+.layer-two {
+    top: 145px;
+    width: 255px;
+    height: 190px;
+}
+
+.layer-three {
+    top: 240px;
+    width: 350px;
+    height: 190px;
+}
+
+.bauble {
+    position: absolute;
+    font-size: 29px;
+    text-shadow: 0 0 8px white;
+}
+
+.bauble-one { color: #e83232; top: 65px; left: 48%; }
+.bauble-two { color: #ffbf00; top: 95px; left: 25%; }
+
+.bauble-three { color: #428cff; top: 75px; left: 30%; }
+.bauble-four { color: #e83232; top: 105px; left: 65%; }
+.bauble-five { color: #ffbf00; top: 125px; left: 47%; }
+
+.bauble-six { color: #ffbf00; top: 115px; left: 25%; }
+.bauble-seven { color: #e83232; top: 75px; left: 50%; }
+.bauble-eight { color: #428cff; top: 125px; left: 70%; }
+
+.tree-trunk {
+    position: absolute;
+    background-color: #80502c;
+    width: 65px;
+    height: 75px;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 5px;
+}
+
+.tree-page h2 {
+    color: #c83232;
+    margin-top: 15px;
+}
+
+.tree-message {
+    font-size: 18px;
+    margin-top: 12px;
+}
+
+@media (max-width: 450px) {
+    .christmas-tree {
+        transform: scale(0.85);
+        transform-origin: top center;
+        margin-bottom: -30px;
+    }
+
+    .tree-page h1 {
+        font-size: 30px;
+    }
+}
