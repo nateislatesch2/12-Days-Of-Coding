@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santa's Gift Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2>🎄 12 Days Of Code</h2>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="giftshop.html">Gift Shop</a>
+            <a href="christmastree.html">Christmas Tree</a>
+            <a href="christmasquiz.html">Christmas Quiz</a>
+            <a href="giftfinder.html">Gift Finder</a>
+            <a href="secretmessage.html">Secret Message</a>
+        </div>
+    </nav>
+
+    <section class="finder-page">
+
+        <h1>🎁 Santa's Gift Finder</h1>
+        <p>Not sure what to buy? Let Santa help you!</p>
+
+        <div class="finder-box">
+            <h2>Choose a gift category</h2>
+
+            <select id="giftCategory">
+                <option value="">-- Select a category --</option>
+                <option value="football">Football</option>
+                <option value="technology">Technology</option>
+                <option value="gaming">Gaming</option>
+                <option value="fashion">Fashion</option>
+                <option value="creative">Creative Gifts </option>
+            </select>
+
+            <button onclick="findGifts()">Find Gift Ideas 🎄</button>
+        </div>
+
+        <div id="giftResults"></div>
+
+    </section>
+
+    <footer>
+        <p>Created by Nathan Olofintuade | Web Developer</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
