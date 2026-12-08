@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2>🎄 12 Days Of Code</h2>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="index.html#wishlist">Wishlist</a>
+            <a href="giftshop.html">Gift Shop</a>
+            <a href="christmastree.html">Christmas Tree</a>
+            <a href="christmasquiz.html">Christmas Quiz</a>
+        </div>
+    </nav>
+
+    <section class="quiz-page">
+
+        <h1>🎅 Christmas Quiz Time! 🎄</h1>
+        <p>Test your Christmas knowledge with these 5 questions!</p>
+
+        <form id="christmasQuiz">
+
+            <div class="quiz-question">
+                <h3>1. When is Christmas Day?</h3>
+                <label><input type="radio" name="q1" value="a" required> 1st December</label>
+                <label><input type="radio" name="q1" value="b"> 25th December</label>
+                <label><input type="radio" name="q1" value="c"> 31st December</label>
+            </div>
+
+            <div class="quiz-question">
+                <h3>2. What colour is Rudolph's nose?</h3>
+                <label><input type="radio" name="q2" value="a" required> Blue</label>
+                <label><input type="radio" name="q2" value="b"> Green</label>
+                <label><input type="radio" name="q2" value="c"> Red</label>
+            </div>
+
+            <div class="quiz-question">
+                <h3>3. What does Santa travel in?</h3>
+                <label><input type="radio" name="q3" value="a" required> A sleigh</label>
+                <label><input type="radio" name="q3" value="b"> A bus</label>
+                <label><input type="radio" name="q3" value="c"> A train</label>
+            </div>
+
+            <div class="quiz-question">
+                <h3>4. What do people traditionally put on top of a Christmas tree?</h3>
+                <label><input type="radio" name="q4" value="a" required> A shoe</label>
+                <label><input type="radio" name="q4" value="b"> A star</label>
+                <label><input type="radio" name="q4" value="c"> A book</label>
+            </div>
+
+            <div class="quiz-question">
+                <h3>5. What animals pull Santa's sleigh?</h3>
+                <label><input type="radio" name="q5" value="a" required> Horses</label>
+                <label><input type="radio" name="q5" value="b"> Dogs</label>
+                <label><input type="radio" name="q5" value="c"> Reindeer</label>
+            </div>
+
+            <button type="submit" class="quiz-button">Submit Answers 🎄</button>
+
+        </form>
+
+        <div id="quizResult"></div>
+
+    </section>
+
+    <footer>
+        <p>Created by Nathan Olofintuade | Web Developer</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
